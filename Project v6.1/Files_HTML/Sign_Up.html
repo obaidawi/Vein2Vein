@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta charset="UTF-8">
+<title>Vein2Vein - SignUp</title>
+<link rel="stylesheet" href="../Files_CSS/Sign_In.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body class="signup-body">
+    
+    <header>
+
+
+         <nav> <!-- navigation bar -->
+              <div class="logo">Vein2Vein</div>    <!-- logo of the website -->   
+
+            <ul>
+              <!-- <li>  <a href="#">Home</a>  </li>
+              <li> <a href="#">About Us</a>  </li>
+              <li>  <a href="#">Contact Us</a>  </li>
+              <li>  <a href="#">FeedBack</a>  </li> -->
+
+              
+            </ul>   
+            
+        </nav>
+
+    </header>
+
+    <div class="container-signup">
+
+
+        <form class="form-box" id="signupForm">     <!--form that contain all sign up information-->
+
+            <h1 class="signup">Sign Up </h1>  <br> <br><br>
+
+            <input type="text" id="firstName" placeholder="First Name" required>   <!-- enter first name  -->
+            <input type="text" id="secondName" placeholder="Last Name" required>   <!-- enter last name -->
+            
+            <!-- <label for="birthday">Birthday</label>    -->
+            <br>
+
+            <input type="date" id="birthday" required>    <!-- enter the date of birth -->
+            <br>
+
+            <!-- <label for="gender" id="gen-id">Choose your Gender :</label><br>  gender lable -->
+            
+                <select name="Gender" id="gender" required>    <!-- select gender from options -->
+                    <option value="Gender" hidden>Gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                </select>
+              <br>
+              <br>  
+            
+            <input type="email" id="email" placeholder="E-mail" required>    <!-- enter email -->
+            <br>
+            <input type="tel" id="phone" placeholder="Mobile Number" required>
+  <!-- enter mobile number -->
+            <br>
+            
+            <div class="password-cont">
+                <input type="password" id="password" placeholder="Enter your password" required>  <!-- let user choose a password -->
+                <span id="togglePassword" class="fa fa-eye-slash"></span>
+            </div>    
+            
+            <button type="submit" id="signupBtn">Submit</button>   <!-- submit button -->
+
+            <br>
+            <br>
+            <label>Already have an account? <a href="Sign_In.html" style="color: blue;">Log In</a></label>
+        
+        </form>
+
+    </div>
+
+
+    <br><br>
+    <hr>
+    <br>
+
+ <script type="module" src="../Files_JS/Sign_In.js"></script>
+ <script type="module" src="../Files_JS/Sign_Up_Auth.js"></script>
+</body>
+</html>

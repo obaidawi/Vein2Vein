@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <title>Vein2Vein</title>
+     <link rel="stylesheet" href="../Files_CSS/home.css">
+     <link rel="icon" href="https://alsahwa.om/wp-content/uploads/2021/12/img_0902.jpg">
+    </head>   
+<body>
+    <header>
+        <nav >
+         <div class="logo">Vein2Vein</div>
+             <ul class="firstList"> 
+                <li><a href="home.html">HOME</a></li>
+                <li><a href="requests.html">REQUESTS</a></li>
+                <li><a href="tracking.html">TRACKING</a></li>
+                <li><a href="about us.html">ABOUT US</a></li>
+                <li><a href="contact.html">CONTACT US</a></li>
+               
+               <li id="adminLink" style="display: none;">
+                   <a href="admin-dashboard.html">ADMIN</a>
+               </li>
+            </ul>    
+
+
+     <div class="settings">
+    <button class="settings-btn" onclick="toggleMenu()">⚙️</button>
+
+    <div class="dropdown" id="menu">
+      <button class="menu-item" id="profileBtn">👤 Profile</button>
+      <button
+            class="menu-item"
+            id="feedbackBtn"
+            onclick="window.location.href='feedback.html'">
+            💬 FeedBack
+      </button> 
+           
+      <button class="menu-item" id="logoutBtn">🚪 Logout</button>
+
+    </div>
+  </div>
+
+         </nav>  
+    </header>
+<h1 id="main">A Single Drop<br>
+<span id="CSAL">Can Save A Life</span> </h1>
+<br>
+<p class="parag">Connect donors with people in need <span>fast, safe, and nearby</span> </p>
+
+
+<div class="buttons">
+<button class="Become-donor" onclick="openPopup('donorPopup')">Become a Donor</button>
+
+<button class="Request" onclick="openPopup('popup')">Request for Blood</button>
+
+<!-- ------------------------- -->
+    <div class="popup" id="popup">
+    <div class="popup-content">
+    <span class="close" onclick="closePopup('popup')">&times;</span>
+
+    <h2>Enter Information</h2>
+
+    <label id="BloodType"> Blood Type</label> <br>
+         <select id="bloodType" class="options">
+                <option value="" disabled selected hidden>Choose Blood Type</option>   
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>O+</option>
+                <option>O-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+
+        </select>
+<br>
+    <label id="Location">City</label> <br>
+        <select id="city" class="options">
+            <option value="" disabled selected hidden>Choose City</option>   
+            <option>Irbid</option>
+            <option>Amman</option>
+            <option>Karak</option>
+            <option>Zarqa'a</option>
+            <option>Ajloun</option>
+            <option>Mafrag</option>
+            <option>Jerash</option>
+            <option>Balqa</option>
+            <option>Madaba</option>
+            <option>Tafilah</option>
+            <option>Ma'an</option>
+            <option>Aqaba</option>
+        </select>
+
+        <label id="Center">Donation Center</label>
+    <select id="center" class="options">
+      <option value="" disabled selected hidden>Choose Center</option>
+    </select>
+
+<br>
+
+    <button id="submit" type="button">Submit</button>
+  </div>
+</div>
+
+ <div class="popup" id="donorPopup">
+  <div class="popup-content">
+
+    <span class="close" onclick="closePopup('donorPopup')">&times;</span>
+
+    <h2>Donor Information</h2>
+
+    <label id="BloodType">Blood Type</label>
+
+    <select id="donorBloodType" class="options">
+      <option value="" disabled selected hidden>Choose Blood Type</option>
+      <option>A+</option>
+      <option>A-</option>
+      <option>B+</option>
+      <option>B-</option>
+      <option>O+</option>
+      <option>O-</option>
+      <option>AB+</option>
+      <option>AB-</option>
+    </select>
+
+    <br>
+
+    <label id="Location">City</label>
+
+    <select id="donorCity" class="options">
+      <option value="" disabled selected hidden>Choose City</option>
+      <option>Irbid</option>
+      <option>Amman</option>
+      <option>Zarqa'a</option>
+      <option>Karak</option>
+      <option>Ajloun</option>
+      <option>Mafrag</option>
+      <option>Jerash</option>
+      <option>Balqa</option>
+      <option>Madaba</option>
+      <option>Tafilah</option>
+      <option>Ma'an</option>
+      <option>Aqaba</option>
+    </select>
+
+    <br>
+
+    <br>
+
+    <button id="donorSubmit" type="button">Submit</button>
+
+  </div>
+</div>
+
+<!-- ------------------------- -->
+
+</div>
+
+<footer>
+
+    <p>© 2026 Vein2Vein | Every Donation Saves a Life ❤️</p>
+
+</footer>
+
+<script src="../Files_JS/Sign_In.js"></script>
+<script type="module" src="../Files_JS/Home_Auth.js"></script>
+
+</body>
+</html>

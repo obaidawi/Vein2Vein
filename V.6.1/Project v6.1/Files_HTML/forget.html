@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+
+  <title>Vein2Vein - Reset Password</title>
+
+  <link rel="stylesheet" href="../Files_CSS/Sign_In.css">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="signin-body">
+
+  <header>
+    <nav>
+
+      <div class="logo">Vein2Vein</div>
+
+      
+
+    </nav>
+  </header>
+
+  <div class="container">
+
+    <form class="form-box" id="forgotForm">
+
+      <h1>Reset Password</h1>
+
+      <input
+        type="email"
+        id="email"
+        placeholder="Enter your E-mail"
+        required>
+
+      <button type="submit" id="resetBtn">
+        Send Reset Link
+      </button>
+
+      <br><br>
+
+      <a href="Sign_In.html">Back to Login</a>
+
+    </form>
+
+  </div>
+
+  <script type="module">
+
+    import { resetPassword } from "../firebaseService.js";
+
+    const form = document.getElementById("forgotForm");
+    const resetBtn = document.getElementById("resetBtn");
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const email = document.getElementById("email").value.trim();
+
+      if (!email) {
+        alert("Please enter your email");
+        return;
+      }
+
+      resetBtn.disabled = true;
+      resetBtn.textContent = "Sending...";
+
+      try {
+
+        await resetPassword(email);
+
+        alert("Check Your Email");
+
+        form.reset();
+
+      } catch (error) {
+
+        console.log(error);
+
+        if (error.code === "auth/invalid-email") {
+
+          alert("Email Not Correct");
+
+        } else {
+
+          alert("Error: " + error.message);
+
+        }
+
+      } finally {
+
+        resetBtn.disabled = false;
+        resetBtn.textContent = "Send Reset Link";
+      }
+    });
+
+  </script>
+
+</body>
+</html>

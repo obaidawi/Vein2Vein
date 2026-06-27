@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+
+    <title>Vein2Vein - Settings</title>
+
+    <link rel="stylesheet" href="../Files_CSS/Sign_In.css">
+    <link rel="stylesheet" href="../Files_CSS/home.css">
+    
+</head>
+
+<body class="setting">
+
+<div class="container">
+
+    <h1>Settings</h1>
+
+    <button class="edt-phoneNum" onclick="openPopup('popup1')">
+        <span class="icon">📞</span> Edit Phone Number
+    </button>
+
+    <button class="edt-email" onclick="openPopup('popup2')">
+        <span class="icon">📧</span> Edit E-mail
+    </button>
+
+    <button class="change-pass" onclick="openPopup('popup3')">
+        <span class="icon">🔑</span> Change Password
+    </button>
+
+    <button class="delete-acc" onclick="openPopup('popup4')">
+        <span class="icon">🗑️</span> Delete Account
+    </button>
+
+    <button class="back-btn" onclick="window.location.href='profile.html'">
+        <span >↩</span>  Back
+    </button>
+
+</div>
+
+<!-- PHONE -->
+
+<div class="popup" id="popup1">
+    <div class="popup-content">
+
+        <span class="close" onclick="closePopup('popup1')">&times;</span>
+
+        <h2>Edit Your Phone Number</h2>
+
+        <input type="tel" id="newPhone" placeholder="+962 7XXXXXXXX">
+
+        <button id="savePhoneBtn">Save Changes</button>
+
+    </div>
+</div>
+
+<!-- EMAIL -->
+
+<div class="popup" id="popup2">
+    <div class="popup-content">
+
+        <span class="close" onclick="closePopup('popup2')">&times;</span>
+
+        <h2>Edit Your Email Address</h2>
+
+        <input type="email" id="newEmail" placeholder="example@gmail.com">
+
+        <button id="saveEmailBtn">Save Changes</button>
+
+    </div>
+</div>
+
+<!-- PASSWORD -->
+
+<div class="popup" id="popup3">
+    <div class="popup-content">
+
+        <span class="close" onclick="closePopup('popup3')">&times;</span>
+
+        <h2>Change Password</h2>
+
+        
+        <input type="password" id="newPassword" placeholder="New Password">
+        
+        <button id="savePasswordBtn">Save Changes</button>
+
+    </div>
+</div>
+
+<!-- DELETE -->
+
+<div class="popup" id="popup4">
+    <div class="popup-content">
+
+        <span class="close" onclick="closePopup('popup4')">&times;</span>
+
+        <h2>Delete Account</h2>
+
+        <p>Are you sure you want to delete your account?</p>
+
+        <button id="confirmDeleteBtn">Yes, Delete</button>
+
+        <button id="cancelDeleteBtn" onclick="closePopup('popup4')">
+            Cancel
+        </button>
+
+    </div>
+</div>
+
+<script src="../Files_JS/Sign_In.js"></script>
+<script type="module" src="../Files_JS/Setting_Auth.js"></script>
+
+</body>
+
+</html>

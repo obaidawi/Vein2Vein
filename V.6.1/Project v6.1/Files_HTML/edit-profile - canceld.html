@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Vein2Vein - Edit Profile</title>
+  <link rel="stylesheet" href="../Files_CSS/home.css">
+</head>
+
+<body class="profile-page">
+
+  <div class="profile-container">
+    <h2 class="My-profile">Edit Profile</h2>
+
+    <input type="text" id="firstName" placeholder="First Name">
+    <br><br>
+
+    <input type="text" id="secondName" placeholder="Last Name">
+    <br><br>
+
+    <input type="tel" id="phone" placeholder="Phone Number">
+    <br><br>
+
+    <select id="bloodType">
+      <option value="">Choose Blood Type</option>
+      <option>A+</option>
+      <option>A-</option>
+      <option>B+</option>
+      <option>B-</option>
+      <option>O+</option>
+      <option>O-</option>
+      <option>AB+</option>
+      <option>AB-</option>
+    </select>
+
+    <br><br>
+
+    <select id="city">
+      <option value="">Choose City</option>
+      <option>Irbid</option>
+      <option>Amman</option>
+      <option>Karak</option>
+      <option>Ajloun</option>
+      <option>Mafrag</option>
+      <option>Jerash</option>
+      <option>Balqa</option>
+      <option>Madaba</option>
+      <option>Tafilah</option>
+      <option>Ma'an</option>
+      <option>Aqaba</option>
+    </select>
+
+    <button class="edit-btn" id="saveProfileBtn">Save Changes</button>
+
+    <button class="edit-btn" onclick="window.location.href='profile.html'">
+      Back
+    </button>
+  </div>
+
+  <script type="module" src="../Files_JS/Edit_Profile_Auth.js"></script>
+
+</body>
+</html>

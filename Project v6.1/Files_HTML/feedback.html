@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feedback | Vein2Vein</title>
+
+    <link rel="stylesheet" href="../Files_CSS/feedback.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div class="logo">Vein2Vein</div>
+
+        <ul>
+            <li><a href="home.html">HOME</a></li>
+            <li><a href="requests.html">REQUESTS</a></li>
+            <li><a href="tracking.html">TRACKING</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>Feedback</h1>
+
+        <p>We value your opinion ❤️</p>
+
+        <!-- Stars -->
+        <form id="feedbackForm">
+
+            <div class="stars">
+
+                <input type="radio" id="s5" name="star" value="5">
+                <label for="s5">★</label>
+
+                <input type="radio" id="s4" name="star" value="4">
+                <label for="s4">★</label>
+
+                <input type="radio" id="s3" name="star" value="3">
+                <label for="s3">★</label>
+
+                <input type="radio" id="s2" name="star" value="2">
+                <label for="s2">★</label>
+
+                <input type="radio" id="s1" name="star" value="1">
+                <label for="s1">★</label>
+
+            </div>
+
+            <input type="text" placeholder="Your Name">
+
+            <textarea placeholder="Write your feedback..."></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script type="module">
+
+document.getElementById("feedbackForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("Thank you for your feedback ❤️");
+});
+</script>
+
+
+</body>
+</html>
